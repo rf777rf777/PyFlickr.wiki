@@ -14,7 +14,7 @@ If you want to get someone's user information, you should create a [User Instanc
 
 #### Example :
 
-```python=3.6
+```python
 user = PyFlickr.getUser(user_id="139958401@N06")
 ```
 
@@ -36,7 +36,7 @@ Now, you get a **User instance** named **user**, and it has **6** methods : [get
 This method has no parameters.
 
 #### Example : 
-```python=3.6
+```python
 user_about = user.getAbout()
 ```
 
@@ -89,7 +89,7 @@ user_about = user.getAbout()
 
 #### Example : 
 
-```python=3.6
+```python
 # Return 1 page of PhotoStream Page.
 user_photo_stream = user.getPhotoStream()
 
@@ -132,7 +132,7 @@ user_photo_stream = user.getPhotoStream(limit_trigger = False)
 
 #### Example : 
 
-```python=3.6
+```python
 # Return 1 page of Albums Page.
 user_albums = user.getAlbums()
 
@@ -177,7 +177,7 @@ user_albums = user.getAlbums(limit_trigger = False)
 
 #### Example : 
 
-```python=3.6
+```python
 # Return 1 page of Faves Page.
 user_favorites = user.getFaves()
 
@@ -216,7 +216,7 @@ user_favorites = user.getFaves(limit_trigger = False)
 
 #### Example : 
 
-```python=3.6
+```python
 # Return 1 page of Galleries Page.
 user_galleries = user.getGalleries()
 
@@ -252,7 +252,7 @@ user_galleries = user.getGalleries(limit_trigger = False)
 
 #### Example : 
 
-```python=3.6
+```python
 # Return 1 page of Groups Page.
 user_groups = user.getGroups()
 
