@@ -72,7 +72,7 @@ user_about = user.getAbout()
     "https://www.flickr.com/photos/139958401@N06/44277693001/",
     "https://www.flickr.com/photos/139958401@N06/44277691471/"
   ]
-},
+}
 ```
 
 ***
