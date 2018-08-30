@@ -14,7 +14,7 @@ If you want to get photo's every kind of sizes, you can create [Photo Instance](
 | ----------- | ---- | ----------------- |
 | photo_url   | str  | Photo url is like: https://www.flickr.com/photos/139958401@N06/43371871895/ |
 
-[photo_url] accept these kinds of url below:
+**photo_url** accept these kinds of url below:
 
 |               Kinds of photo_url              |
 | -------------------------------------------------- | 
