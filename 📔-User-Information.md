@@ -4,15 +4,15 @@ If you want to get someone's user information, you should create a [User Instanc
 
 ## ✏️ User Instance
 
-### 🔸 **`PyFlickr.getUser([user_id])`** - Get User instance
+#### 🔸 **`PyFlickr.getUser([user_id])`** - Get User instance
 
-### Parameters :
+#### Parameters :
 
 |    Name     | Type |    Description    | 
 | ----------- | ---- | ----------------- |
 | user_id     | str  | Find this parameter at someone's flickr url, like this :![user_id](https://upload.cc/i1/2018/08/28/sYzCIg.png)|
 
-### Example :
+#### Example :
 
 ```python=3.6
 user = PyFlickr.getUser(user_id="139958401@N06")
@@ -30,17 +30,17 @@ Now, you get a **User instance** named **user**, and it has **6** methods : [get
 
 <a id="get_about" />
 
-### 🔸 **`user.getAbout()`** - Get User about
+#### 🔸 **`user.getAbout()`** - Get User About
 
-### Parameters : 
+#### Parameters : 
 This method has no parameters.
 
-### Example : 
+#### Example : 
 ```python=3.6
 user_about = user.getAbout()
 ```
 
-### Return Data : 
+#### Return Data : 
 ```json
 {
   "title": "Syashin Chen",
@@ -74,18 +74,20 @@ user_about = user.getAbout()
 }
 ```
 
+***
+
 <a id="get_photo_stream" />
 
-### 🔸 **`user.getPhotoStream([limit_trigger],[limit_page])`** - Get User Photostream
+#### 🔸 **`user.getPhotoStream([limit_trigger],[limit_page])`** - Get User Photostream
 
-### Parameters : 
+#### Parameters : 
 
 |      Name     |   Type   |   Description   | 
 | ------------- | -------- |  -------------  |
 | limit_trigger |   bool   |   It is uesd to set a limit to the returning pages through there are perhaps too many photos on **Photostream Page**. Default **limit_trigger = True** .   |
 | limit_page    |   int    |   The limit number of returning pages. Default **limit_page = 1**, and will be **invalid** when **limit_trigger = False** .  |
 
-### Example : 
+#### Example : 
 
 ```python=3.6
 # Return 1 page of PhotoStream Page.
@@ -97,7 +99,7 @@ user_photo_stream = user.getPhotoStream(limit_page = 3)
 # Return all pages of PhotoStream Page.
 user_photo_stream = user.getPhotoStream(limit_trigger = False)
 ```
-### Return Data : 
+#### Return Data : 
 ```json
 {
   "Limit_Trigger": "False",
@@ -115,18 +117,20 @@ user_photo_stream = user.getPhotoStream(limit_trigger = False)
 }
 ```
 
+***
+
 <a id="get_albums" />
 
-### 🔸 **`user.getAlbums([limit_trigger],[limit_page])`** - Get User Albums
+#### 🔸 **`user.getAlbums([limit_trigger],[limit_page])`** - Get User Albums
 
-### Parameters : 
+#### Parameters : 
 
 |      Name     |   Type   |   Description   | 
 | ------------- | -------- |  -------------  |
 | limit_trigger |   bool   |   It is uesd to set a limit to the returning pages through there are perhaps too many albums on **Album Page**. Default **limit_trigger = True** .   |
 | limit_page    |   int    |   The limit number of returning pages. Default **limit_page = 1**, and will be **invalid** when **limit_trigger = False** . |
 
-### Example : 
+#### Example : 
 
 ```python=3.6
 # Return 1 page of Albums Page.
@@ -138,7 +142,7 @@ user_albums = user.getAlbums(limit_page = 3)
 # Return all pages of Albums Page.
 user_albums = user.getAlbums(limit_trigger = False)
 ```
-### Return Data : 
+#### Return Data : 
 ```json
 {
   "Albums_Count": 2,
@@ -158,18 +162,20 @@ user_albums = user.getAlbums(limit_trigger = False)
 }
 ```
 
+***
+
 <a id="get_faves" />
 
-### 🔸 **`user.getFaves([limit_trigger],[limit_page])`** - Get User Favorite Photos
+#### 🔸 **`user.getFaves([limit_trigger],[limit_page])`** - Get User Favorite Photos
 
-### Parameters : 
+#### Parameters : 
 
 |      Name     |   Type   |   Description   | 
 | ------------- | -------- |  -------------  |
 | limit_trigger |   bool   |   It is uesd to set a limit to the returning pages through there are perhaps too many favorites photo on **Faves Page**. Default **limit_trigger = True** .   |
 | limit_page    |   int    |   The limit number of returning pages. Default **limit_page = 1**, and will be **invalid** when **limit_trigger = False** . |
 
-### Example : 
+#### Example : 
 
 ```python=3.6
 # Return 1 page of Faves Page.
@@ -181,7 +187,7 @@ user_favorites = user.getFaves(limit_page = 3)
 # Return all pages of Faves Page.
 user_favorites = user.getFaves(limit_trigger = False)
 ```
-### Return Data : 
+#### Return Data : 
 ```json
 {
   "Faves_Count": 2,
@@ -195,18 +201,20 @@ user_favorites = user.getFaves(limit_trigger = False)
 }
 ```
 
+***
+
 <a id="get_galleries" />
 
-### 🔸 **`user.getGalleries([limit_trigger],[limit_page])`** - Get User Galleries
+#### 🔸 **`user.getGalleries([limit_trigger],[limit_page])`** - Get User Galleries
 
-### Parameters : 
+#### Parameters : 
 
 |      Name     |   Type   |   Description   | 
 | ------------- | -------- |  -------------  |
 | limit_trigger |   bool   |   It is uesd to set a limit to the returning pages through there are perhaps too many Galleries on **Galleries Page**. Default **limit_trigger = True** .   |
 | limit_page    |   int    |   The limit number of returning pages. Default **limit_page = 1**, and will be **invalid** when **limit_trigger = False** . |
 
-### Example : 
+#### Example : 
 
 ```python=3.6
 # Return 1 page of Galleries Page.
@@ -218,7 +226,7 @@ user_galleries = user.getGalleries(limit_page = 3)
 # Return all pages of Galleries Page.
 user_galleries = user.getGalleries(limit_trigger = False)
 ```
-### Return Data : 
+#### Return Data : 
 ```json
 {
   "Galleries_Count": 0,
@@ -229,18 +237,20 @@ user_galleries = user.getGalleries(limit_trigger = False)
 }
 ```
 
+***
+
 <a id="get_groups" />
 
-### 🔸 **`user.getGroups([limit_trigger],[limit_page])`** - Get User Groups
+#### 🔸 **`user.getGroups([limit_trigger],[limit_page])`** - Get User Groups
 
-### Parameters : 
+#### Parameters : 
 
 |      Name     |   Type   |   Description   | 
 | ------------- | -------- |  -------------  |
 | limit_trigger |   bool   |   It is uesd to set a limit to the returning pages through there are perhaps too many Galleries on **Galleries Page**. Default **limit_trigger = True** .   |
 | limit_page    |   int    |   The limit number of returning pages. Default **limit_page = 1**, and will be **invalid** when **limit_trigger = False** .  |
 
-### Example : 
+#### Example : 
 
 ```python=3.6
 # Return 1 page of Groups Page.
@@ -252,7 +262,7 @@ user_groups = user.getGroups(limit_page = 3)
 # Return all pages of Groups Page.
 user_groups = user.getGroups(limit_trigger = False)
 ```
-### Return Data : 
+#### Return Data : 
 ```json
 {
   "Limit_Trigger": "True",
