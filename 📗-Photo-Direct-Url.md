@@ -4,7 +4,7 @@ You can get photo's direct url, just input size page url to [PyFlickr.getPhotoDi
 
 <a id="get_photo_direct_url" />
 
-### ✏️ PyFlickr.getPhotoDirectUrl
+## ✏️ PyFlickr.getPhotoDirectUrl
 
 #### 🔸  **` PyFlickr.getPhotoDirectUrl([size_page_url])`**
 
