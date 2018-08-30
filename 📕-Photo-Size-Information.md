@@ -62,7 +62,7 @@ Now, you get a **Photo Instance** named **target_photo**, and it has **14** prop
 #### Example :
 
 ```python
-target_photo = PyFlickr.getPhoto(photo_url = https://www.flickr.com/photos/139958401@N06/44277691471/)
+target_photo = PyFlickr.getPhoto(photo_url = "https://www.flickr.com/photos/139958401@N06/44277691471/")
 
 #Return title : 44277691471
 title = target_photo.title 
