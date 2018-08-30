@@ -4,7 +4,7 @@ If you want to get photo's every kind of sizes, you can create [Photo Instance](
 
 <a id="photo_instance" />
 
-### ✏️ Photo Instance
+## ✏️  Photo Instance
 
 #### 🔸 **`PyFlickr.getPhoto([photo_url])`** - Get Photo instance
 
@@ -37,7 +37,7 @@ target_photo = PyFlickr.getPhoto(photo_url = slide_page_url)
 
 <a id="instance_properties" />
 
-### ✏️ Instance Properties
+## ✏️ Instance Properties
 Now, you get a **Photo Instance** named **target_photo**, and it has **14** properties :
 
 #### Properties :
