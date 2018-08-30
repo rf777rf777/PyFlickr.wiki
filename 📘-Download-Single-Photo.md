@@ -2,7 +2,7 @@
 
 <a id="singlePhoto_DL" />
 
-### ✏️ PyFlickr.singlePhoto_DL
+## ✏️ PyFlickr.singlePhoto_DL
 #### 🔸 **`PyFlickr.singlePhoto_DL([photo_url], [photo_name_to_save], [photo_size], [folder_path], [chunk_size])`**
 
 #### Parameters :
