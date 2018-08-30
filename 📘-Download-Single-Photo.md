@@ -11,7 +11,7 @@
 |    Name     | Type |    Description    | 
 | ----------- | ---- | ----------------- |
 | photo_url   | str  | This photo_url is like: https://www.flickr.com/photos/139958401@N06/43371871895/  |
-| photo_name_to_save   | str  | Name your photo to be downloaded. Default **photo_name_to_save is an empty string**, and it will save with id as name. |
+| photo_name_to_save   | str  | Name your photo to be downloaded. Default **photo_name_to_save is an empty string**, and it will save with **id** as name. |
 | photo_size   | str  | Give a photo_size string from [Photo Instance Properties Name](#instance_properties). Default **photo_size = "medium_800"**|
 | folder_path   | str  | Give a folder_path string to set where to save your photo. Default **folder_path is an empty string**, and your photo will be save locally.  |
 | chunk_size   | int  | Set chunk_size of your download. Default **chunk_size = 512** |
