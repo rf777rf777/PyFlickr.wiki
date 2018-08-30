@@ -20,7 +20,7 @@
 
 #### Example :
 
-```python=3.6
+```python
 target_album = "https://www.flickr.com/photos/139958401@N06/albums/72157670574464187"
 
 # Download whole albums as folder named Tainan_Taiwan
