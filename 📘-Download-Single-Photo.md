@@ -18,7 +18,7 @@
 
 #### Example :
 
-```python=3.6
+```python
 slide_url = "https://www.flickr.com/photos/139958401@N06/43371867585/"
 
 # Download as 43371867585.jpg
