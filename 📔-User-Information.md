@@ -4,7 +4,7 @@ If you want to get someone's user information, you should create a [User Instanc
 
 ## ✏️ User Instance
 
-🔸 **`PyFlickr.getUser([user_id])`** - Get User instance
+### 🔸 **`PyFlickr.getUser([user_id])`** - Get User instance
 
 ### Parameters :
 
@@ -17,6 +17,10 @@ If you want to get someone's user information, you should create a [User Instanc
 ```python=3.6
 user = PyFlickr.getUser(user_id="139958401@N06")
 ```
+
+
+***
+
 
 <a id="instance_method" />
 
