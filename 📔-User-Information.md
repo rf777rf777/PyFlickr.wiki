@@ -43,7 +43,7 @@ user_about = user.getAbout()
 #### Return Data : 
 ```json
 [
-{
+ {
   "title": "Syashin Chen",
   "subtitle": "PythonTest",
   "avatar": "https://s.yimg.com/pw/images/buddyicon01_r.png#139958401@N06",
@@ -72,7 +72,7 @@ user_about = user.getAbout()
     "https://www.flickr.com/photos/139958401@N06/44277693001/",
     "https://www.flickr.com/photos/139958401@N06/44277691471/"
   ]
-}
+ }
 ]
 ```
 
