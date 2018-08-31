@@ -26,7 +26,7 @@ target_album = "https://www.flickr.com/photos/139958401@N06/albums/7215767057446
 # Download whole albums as folder named Tainan_Taiwan
 PyFlickr.singleAlbum_DL(album_url = target_album)
 
-# Download whole albums with photo's size are "large_2048"
+# Download whole albums with album_photo_size = "large_2048"
 PyFlickr.singleAlbum_DL(album_url = target_album, album_photo_size = "large_2048")
 
 # Download whole albums as folder named New_Album in other folder named ALBUM_FILE
