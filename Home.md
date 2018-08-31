@@ -1,5 +1,5 @@
 ![PyFlickr](https://raw.githubusercontent.com/rf777rf777/PyFlickr/master/content/Banner.jpg)
-# Welcome to PyFlickr Guide 🕮 
+# Welcome to PyFlickr Guide 📚 
 
 **PyFlickr** provides python-developers to access to user, albums, photos and other public information from [**Flickr**](
 https://www.flickr.com/) website. You can customize these to fit your requirements. 
