@@ -107,14 +107,14 @@ user_photo_stream = user.getPhotoStream(limit_trigger = False)
   "Limit_Page": "None",
   "Time_Spend": 19,
   "PhotoStream_Count": 26,
-  "PhotoStream_Result": {
-    "44277693001": "https://www.flickr.com/photos/139958401@N06/44277693001/",
-    "43371871895": "https://www.flickr.com/photos/139958401@N06/43371871895/",
-    "43371871115": "https://www.flickr.com/photos/139958401@N06/43371871115/",
-    "44277691911": "https://www.flickr.com/photos/139958401@N06/44277691911/",
-    "44277691471": "https://www.flickr.com/photos/139958401@N06/44277691471/",
+  "PhotoStream_Result": [
+    "https://www.flickr.com/photos/139958401@N06/44277693001/",
+    "https://www.flickr.com/photos/139958401@N06/43371871895/",
+    "https://www.flickr.com/photos/139958401@N06/43371871115/",
+    "https://www.flickr.com/photos/139958401@N06/44277691911/",
+    "https://www.flickr.com/photos/139958401@N06/44277691471/"
     ...more
-  }
+  ]
 }
 ```
 
@@ -146,20 +146,20 @@ user_albums = user.getAlbums(limit_trigger = False)
 #### Return Data : 
 ```json
 {
+  "Limit_Trigger": "False",
+  "Limit_Page": "None",
+  "Time_Spend": 21,
   "Albums_Count": 2,
-  "Albums_Result": {
-    "72157670574464187": {
-      "title": "Tainan_Taiwan",
-      "url": "https://www.flickr.com/photos/139958401@N06/albums/72157670574464187"
-    },
-    "72157700310278564": {
+  "Albums_Result": [
+    {
       "title": "Travel_to_Japan",
       "url": "https://www.flickr.com/photos/139958401@N06/albums/72157700310278564"
+    },
+    {
+      "title": "Tainan_Taiwan",
+      "url": "https://www.flickr.com/photos/139958401@N06/albums/72157670574464187"
     }
-  },
-  "Limit_Page": 1,
-  "Limit_Trigger": "True",
-  "Time_Spend": 21
+  ]
 }
 ```
 
@@ -191,14 +191,14 @@ user_favorites = user.getFaves(limit_trigger = False)
 #### Return Data : 
 ```json
 {
+  "Limit_Trigger": "False",
+  "Limit_Page": "None",
+  "Time_Spend": 19,
   "Faves_Count": 2,
-  "Faves_Result": {
-    "42447232940": "https://www.flickr.com/photos/bahnlandschaften/42447232940",
-    "9480817678": "https://www.flickr.com/photos/othree/9480817678"
-  },
-  "Limit_Page": 1,
-  "Limit_Trigger": "True",
-  "Time_Spend": 19
+  "Faves_Result": [
+    "https://www.flickr.com/photos/othree/9480817678",
+    "https://www.flickr.com/photos/bahnlandschaften/42447232940"
+  ]
 }
 ```
 
@@ -230,11 +230,11 @@ user_galleries = user.getGalleries(limit_trigger = False)
 #### Return Data : 
 ```json
 {
-  "Galleries_Count": 0,
-  "Galleries_Result": {},
-  "Limit_Page": "None",
   "Limit_Trigger": "False",
-  "Time_Spend": 15
+  "Limit_Page": "None",
+  "Time_Spend": 16,
+  "Galleries_Count": 0,
+  "Galleries_Result": []
 }
 ```
 
@@ -266,36 +266,36 @@ user_groups = user.getGroups(limit_trigger = False)
 #### Return Data : 
 ```json
 {
-  "Limit_Trigger": "True",
-  "Limit_Page": 1,
-  "Time_Spend": 16,
+  "Limit_Trigger": "False",
+  "Limit_Page": "None",
+  "Time_Spend": 17,
   "Groups_Count": 2,
-  "Groups_Result": {
-    "challengefactory": {
+  "Groups_Result": [
+    {
       "url": "https://www.flickr.com/groups/challengefactory/",
       "title": "工厂的挑战",
       "members": {
-        "numbers": "5,596",
+        "numbers": "5,595",
         "url": "https://www.flickr.com/groups/challengefactory/members"
       },
       "photos": {
-        "numbers": "105,913",
+        "numbers": "105,935",
         "url": "https://www.flickr.com/groups/challengefactory/pool"
       },
       "discuss": {
-        "numbers": "145,829",
+        "numbers": "145,849",
         "url": "https://www.flickr.com/groups/challengefactory/discuss"
       }
     },
-    "35mmphotography": {
+    {
       "url": "https://www.flickr.com/groups/35mmphotography/",
       "title": "35mm - Photography",
       "members": {
-        "numbers": "6,565",
+        "numbers": "6,569",
         "url": "https://www.flickr.com/groups/35mmphotography/members"
       },
       "photos": {
-        "numbers": "150,793",
+        "numbers": "150,907",
         "url": "https://www.flickr.com/groups/35mmphotography/pool"
       },
       "discuss": {
@@ -303,6 +303,6 @@ user_groups = user.getGroups(limit_trigger = False)
         "url": "https://www.flickr.com/groups/35mmphotography/discuss"
       }
     }
-  }
+  ]
 }
 ```
