@@ -29,7 +29,7 @@ If you want to get photo's every kind of sizes, you can create [Photo Instance](
 ```python
 slide_page_url = "https://www.flickr.com/photos/139958401@N06/44277691471/" 
 
-# Return Photo Instance
+# Return "Photo Instance"
 target_photo = PyFlickr.getPhoto(photo_url = slide_page_url)
 ```
 
@@ -64,12 +64,12 @@ Now, you get a **Photo Instance** named **target_photo**, and it has **14** prop
 ```python
 target_photo = PyFlickr.getPhoto(photo_url = "https://www.flickr.com/photos/139958401@N06/44277691471/")
 
-#Return title : 44277691471
+#Return "title" : 44277691471
 title = target_photo.title 
 
-#Return size page : https://www.flickr.com/photos/139958401@N06/44277691471/sizes/c
+#Return "size page" : https://www.flickr.com/photos/139958401@N06/44277691471/sizes/c
 size_medium_800 = target_photo.medium_800
 
-#Return size page : https://www.flickr.com/photos/139958401@N06/44277691471/sizes/o
+#Return "size page" : https://www.flickr.com/photos/139958401@N06/44277691471/sizes/o
 size_original = target_photo.original
 ```
