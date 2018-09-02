@@ -91,13 +91,13 @@ user_about = user.getAbout()
 #### Example : 
 
 ```python
-# Return 1 page of PhotoStream Page.
+# Return 1 page of "PhotoStream" Page
 user_photo_stream = user.getPhotoStream()
 
-# Return 3 pages of PhotoStream Page.
+# Return 3 pages of "PhotoStream" Page
 user_photo_stream = user.getPhotoStream(limit_page = 3)
 
-# Return all pages of PhotoStream Page.
+# Return all pages of "PhotoStream" Page
 user_photo_stream = user.getPhotoStream(limit_trigger = False)
 ```
 #### Return Data : 
@@ -134,13 +134,13 @@ user_photo_stream = user.getPhotoStream(limit_trigger = False)
 #### Example : 
 
 ```python
-# Return 1 page of Albums Page.
+# Return 1 page of "Albums" Page
 user_albums = user.getAlbums()
 
-# Return 3 pages of Albums Page.
+# Return 3 pages of "Albums" Page
 user_albums = user.getAlbums(limit_page = 3)
 
-# Return all pages of Albums Page.
+# Return all pages of "Albums" Page
 user_albums = user.getAlbums(limit_trigger = False)
 ```
 #### Return Data : 
@@ -179,13 +179,13 @@ user_albums = user.getAlbums(limit_trigger = False)
 #### Example : 
 
 ```python
-# Return 1 page of Faves Page.
+# Return 1 page of "Faves" Page
 user_favorites = user.getFaves()
 
-# Return 3 pages of Faves Page.
+# Return 3 pages of "Faves" Page
 user_favorites = user.getFaves(limit_page = 3)
 
-# Return all pages of Faves Page.
+# Return all pages of "Faves" Page
 user_favorites = user.getFaves(limit_trigger = False)
 ```
 #### Return Data : 
@@ -218,13 +218,13 @@ user_favorites = user.getFaves(limit_trigger = False)
 #### Example : 
 
 ```python
-# Return 1 page of Galleries Page.
+# Return 1 page of "Galleries" Page
 user_galleries = user.getGalleries()
 
-# Return 3 pages of Galleries Page.
+# Return 3 pages of "Galleries" Page
 user_galleries = user.getGalleries(limit_page = 3)
 
-# Return all pages of Galleries Page.
+# Return all pages of "Galleries" Page
 user_galleries = user.getGalleries(limit_trigger = False)
 ```
 #### Return Data : 
@@ -254,13 +254,13 @@ user_galleries = user.getGalleries(limit_trigger = False)
 #### Example : 
 
 ```python
-# Return 1 page of Groups Page.
+# Return 1 page of "Groups" Page
 user_groups = user.getGroups()
 
-# Return 3 pages of Groups Page.
+# Return 3 pages of "Groups" Page
 user_groups = user.getGroups(limit_page = 3)
 
-# Return all pages of Groups Page.
+# Return all pages of "Groups" Page
 user_groups = user.getGroups(limit_trigger = False)
 ```
 #### Return Data : 
