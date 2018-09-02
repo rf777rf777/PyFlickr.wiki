@@ -10,7 +10,7 @@ If you want to get someone's user information, you should create a [User Instanc
 
 |    Name     | Type |    Description    | 
 | ----------- | ---- | ----------------- |
-| user_id     | str  | Find this parameter at someone's flickr url, like this :![user_id](https://upload.cc/i1/2018/08/28/sYzCIg.png)|
+| user_id     | str  | Find this parameter at someone's flickr url, like this :![user_id](https://raw.githubusercontent.com/rf777rf777/PyFlickr/master/content/user_id.png)|
 
 #### Example :
 
