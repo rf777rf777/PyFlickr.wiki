@@ -23,12 +23,12 @@
 ```python
 target_album = "https://www.flickr.com/photos/139958401@N06/albums/72157670574464187"
 
-# Download whole albums as folder named Tainan_Taiwan
+# Download whole albums as folder named "Tainan_Taiwan"(album's original name)
 PyFlickr.singleAlbum_DL(album_url = target_album)
 
 # Download whole albums with album_photo_size = "large_2048"
 PyFlickr.singleAlbum_DL(album_url = target_album, album_photo_size = "large_2048")
 
-# Download whole albums as folder named New_Album in other folder named ALBUM_FILE
+# Download whole albums as folder named "New_Album" in other folder named "ALBUM_FILE"
 PyFlickr.singleAlbum_DL(album_url = target_album, album_name_to_save = "New_Album", folder_path = "ALBUM_FILE")
 ```
