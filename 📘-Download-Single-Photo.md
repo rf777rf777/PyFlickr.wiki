@@ -21,13 +21,13 @@
 ```python
 slide_url = "https://www.flickr.com/photos/139958401@N06/43371867585/"
 
-# Download as 43371867585.jpg
+# Download as "43371867585.jpg"
 PyFlickr.singlePhoto_DL(photo_url = slide_url)
 
-# Download as A_new_photo.jpg and photo_size = small_320
+# Download as "A_new_photo.jpg" and photo_size = "small_320"
 PyFlickr.singlePhoto_DL(photo_url = slide_url, photo_name_to_save = "A_new_photo", photo_size = "small_320")
 
-# Download as 43371867585.jpg in folder named FILE
+# Download as "43371867585.jpg" in a folder named "FILE"
 PyFlickr.singlePhoto_DL(photo_url = slide_url, folder_path = "FILE")
 
 ```
