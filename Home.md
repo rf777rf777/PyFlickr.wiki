@@ -6,7 +6,7 @@ https://www.flickr.com/) website. You can customize these to fit your requiremen
 
 This API also provide an easy way to download public photos and albums.
 
-#### For more details, please see :
+#### ❗️ For more details, please see :
 #### 1.  [Setup](https://github.com/rf777rf777/PyFlickr/wiki/%F0%9F%93%92-Setup)
 #### 2.  [Getting Start](https://github.com/rf777rf777/PyFlickr/wiki/%F0%9F%93%93-Getting-Start)
 #### 3.  [User Information](https://github.com/rf777rf777/PyFlickr/wiki/%F0%9F%93%94-User-Information)
