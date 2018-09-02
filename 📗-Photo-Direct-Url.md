@@ -19,6 +19,6 @@ You can get photo's direct url, just input size page url to [PyFlickr.getPhotoDi
 ```python
 small_240_page = "https://www.flickr.com/photos/139958401@N06/44277691471/sizes/c/"
 
-# Return https://c2.staticflickr.com/2/1896/43371871895_d1ab713987_m.jpg
+# Return "https://c2.staticflickr.com/2/1896/43371871895_d1ab713987_m.jpg"
 target_photo_direct = PyFlickr.getPhotoDirectUrl(size_page_url = small_240_page)
 ```
