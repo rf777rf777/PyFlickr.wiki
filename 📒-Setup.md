@@ -1,4 +1,4 @@
-~~To install PyFlickr, simply use pip:~~ **not available yet**
+To install PyFlickr, simply use pip:
 ```shell
 $ pip install PyFlickr
 ```
